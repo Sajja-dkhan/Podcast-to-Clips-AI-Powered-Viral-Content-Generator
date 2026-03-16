@@ -1,0 +1,4 @@
+# AI SquadX VIP – Clipper Backend Dependencies
+flask>=3.0.0
+flask-cors>=4.0.0
+yt-dlp>=2024.1.0
